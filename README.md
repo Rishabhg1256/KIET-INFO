@@ -1,2 +1,2 @@
 # KIET-INFO
-All project info of KIET projects.
+All project info of KIET college projects.
